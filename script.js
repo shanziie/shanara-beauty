@@ -1,66 +1,84 @@
-window.addEventListener('scroll', () => {
-    const nav = document.querySelector('.navbar');
-    if (window.scrollY > 50) {
-        nav.style.background = '#ffffff';
-        nav.style.boxShadow = '0 5px 20px rgba(0,0,0,0.05)';
-    } else {
-        nav.style.background = 'rgba(255, 255, 255, 0.7)';
-        nav.style.boxShadow = 'none';
-    }
-});
-
-document.getElementById('beautyForm').addEventListener('submit', function(e) {
-    e.preventDefault();
-
-    const name = document.getElementById('userName').value;
-    const email = document.getElementById('userEmail').value;
-    const message = document.getElementById('userMessage').value;
-    const container = document.getElementById('reviewContainer');
-
-    const card = document.createElement('div');
-    card.className = 'review-card';
+document.addEventListener('DOMContentLoaded', () => {
     
-   card.innerHTML = `
-        <h4>${name}</h4>
-        <p class="review-email">${email}</p>
-        <p>"${message}"</p>
-        <div class="stars">⭐⭐⭐⭐⭐</div>
-    `;
+    let reviews = [
+        {
+            name: "Lia Kartika",
+            image: "https://randomuser.me/api/portraits/women/44.jpg",
+            text: "Serumnya ajaib banget! Kulit kusamku jadi glow dalam 2 minggu. Nggak lengket sama sekali.",
+            rating: 5
+        },
+        {
+            name: "Sarah Wijaya",
+            image: "https://randomuser.me/api/portraits/women/68.jpg",
+            text: "Moisturizer Gel-nya super adem. Cocok buat kulitku yang berminyak dan gampang kemerahan. Love!",
+            rating: 5
+        }
+    ];
 
-    container.insertBefore(card, container.firstChild);
+    const reviewContainer = document.getElementById('review-container');
+    const reviewForm = document.getElementById('review-form');
 
-    card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-
-    this.reset();
-    alert(`Terima kasih sudah berbagi, ${name}! Review kamu sangat berarti bagi kami. ✨`);
-});
-
-const buttons = document.querySelectorAll('.add-cart');
-buttons.forEach(btn => {
-    btn.addEventListener('click', function() {
-        const productName = this.parentElement.querySelector('h3').innerText;
-        
-        const originalText = this.innerText;
-        this.innerText = 'Added to Bag! 🛍️';
-        this.style.background = '#b39cd0';
-        this.style.color = 'white';
-        
-        setTimeout(() => {
-            this.innerText = originalText;
-            this.style.background = 'transparent';
-            this.style.color = '#4a4a4a';
-        }, 2000);
-
-        console.log(`${productName} ditambahkan ke keranjang.`);
-    });
-});
-
-document.querySelectorAll('.nav-links a').forEach(anchor => {
-    anchor.addEventListener('click', function(e) {
-        e.preventDefault();
-        const targetId = this.getAttribute('href');
-        document.querySelector(targetId).scrollIntoView({
-            behavior: 'smooth'
+    function displayReviews() {
+        reviewContainer.innerHTML = '';
+        reviews.forEach(review => {
+            let stars = '<i class="bi bi-star-fill text-warning"></i> '.repeat(review.rating);
+            
+            const reviewHtml = `
+                <div class="col-md-6">
+                    <div class="review-card card border-0 shadow-sm p-4 h-100 rounded-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="${review.image}" class="rounded-circle review-img me-3" alt="${review.name}">
+                            <div>
+                                <h6 class="fw-bold mb-0">${review.name}</h6>
+                                <div class="small">${stars}</div>
+                            </div>
+                        </div>
+                        <p class="text-muted small mb-0 fs-italic">"${review.text}"</p>
+                    </div>
+                </div>
+            `;
+            reviewContainer.insertAdjacentHTML('beforeend', reviewHtml);
         });
+    }
+
+    reviewForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        const nameInput = document.getElementById('review-name').value;
+        const textInput = document.getElementById('review-text').value;
+
+ 
+        if (nameInput && textInput) {
+            const newReview = {
+                name: nameInput,
+     
+                image: "https://randomuser.me/api/portraits/lego/1.jpg", 
+                text: textInput,
+                rating: 5 
+            };
+
+  
+            reviews.push(newReview);
+            
+
+            displayReviews();
+            
+    
+            reviewForm.reset();
+            alert("Terima kasih, " + nameInput + "! Review kamu sudah ditambahkan. ✨");
+        }
     });
+
+    const navEl = document.querySelector('.navbar');
+    const bodyEl = document.body;
+
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+            navEl.classList.add('shadow-sm');
+        } else {
+            navEl.classList.remove('shadow-sm');
+        }
+    });
+
+    displayReviews();
 });

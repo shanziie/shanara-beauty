@@ -3,148 +3,135 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shanara Beauty | Your Skin, Your Glow</title>
+    <title>Shanara Beauty - Glow Everyday</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 </head>
-<body>
+<body data-bs-spy="scroll" data-bs-target="#navbarNav" data-bs-offset="100">
 
-    <a href="#" class="whatsapp-float">
-        <span>Tanya Beauty Consultant</span> 💬
-    </a>
-
-    <nav class="navbar">
-        <div class="logo">SHANARA <span>Beauty</span></div>
-        <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">Our Secret</a></li>
-            <li><a href="#products">Collection</a></li>
-            <li><a href="#review">Reviews</a></li>
-        </ul>
+    <nav class="navbar navbar-expand-lg sticky-top main-nav">
+        <div class="container">
+            <a class="navbar-brand logo" href="#">SHANARA <span>Beauty</span></a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="bi bi-filter-right fs-1 text-accent"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto fw-medium">
+                    <li class="nav-item"><a class="nav-link px-3" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#features">About</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#products">Collection</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#review">Reviews</a></li>
+                </ul>
+                <div class="ms-lg-3 mt-3 mt-lg-0">
+                    <button class="btn btn-accent rounded-pill px-4">Shop Now</button>
+                </div>
+            </div>
+        </div>
     </nav>
 
-    <header id="home" class="hero">
-        <div class="hero-content">
-            <span class="sub-title">Premium Skin Care Solution</span>
-            <h1>Your Skin,<br>Your Glow</h1>
-            <p>Shanara Beauty menghadirkan kemurnian alam dalam setiap tetes formula skincare kami. Dirancang dengan teknologi *Cold-Pressed* untuk menjaga nutrisi bahan alami tetap utuh sampai ke kulitmu.</p>
-            <div class="hero-btns">
-                <button class="btn-primary">Shop Now</button>
-                <button class="btn-secondary">Learn More</button>
-            </div>
-        </div>
-        <div class="hero-image">
-            <div class="circle-bg"></div>
-            <img src="https://cdn.thewirecutter.com/wp-content/media/2024/12/ROUNDUP-KOREAN-SKINCARE-2048px-9736-2x1-1.jpg?width=2048&quality=75&crop=2:1&auto=webp" alt="Skincare Model">
-        </div>
-    </header>
-
-    <section class="info-bar">
-        <div class="info-item">✨ 100% Vegan</div>
-        <div class="info-item">🌿 Natural Ingredients</div>
-        <div class="info-item">🐰 Cruelty Free</div>
-        <div class="info-item">🧪 Dermatologist Tested</div>
-    </section>
-
-    <section id="about" class="about-section">
-        <div class="section-header">
-            <h2 class="section-title">The <span>Secret</span> Ingredients</h2>
-            <p>Kenapa Shanara berbeda? Kami menggunakan bahan aktif terbaik dari alam.</p>
-        </div>
-        <div class="ingredients-grid">
-            <div class="ing-card">
-                <h3>Niacinamide 5%</h3>
-                <p>Mencerahkan kulit kusam dan menyamarkan noda hitam dalam 7 hari.</p>
-            </div>
-            <div class="ing-card">
-                <h3>Hyaluronic Acid</h3>
-                <p>Mengunci kelembapan hingga lapisan kulit terdalam agar kenyal seharian.</p>
-            </div>
-            <div class="ing-card">
-                <h3>Centella Asiatica</h3>
-                <p>Menenangkan kulit kemerahan dan memperkuat skin barrier.</p>
-            </div>
-        </div>
-    </section>
-
-    <section id="products" class="products">
-        <h2 class="section-title">Glow <span>Collection</span></h2>
-        <div class="product-grid">
-            <div class="product-card">
-                <div class="badge">Best Seller</div>
-                <div class="img-container">
-                    <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=500&auto=format&fit=crop" alt="Serum">
-                </div>
-                <h3>Radiance Serum</h3>
-                <p class="description">Serum pencerah dengan Nano-Technology.</p>
-                <p class="price">Rp 189.000</p>
-                <button class="add-cart">Add to Cart</button>
-            </div>
-            <div class="product-card">
-                <div class="img-container">
-                    <img src="https://th.bing.com/th/id/R.78d6e55d819289eb6538c6687141e230?rik=2w4%2fIIgVTuF4TA&riu=http%3a%2f%2fhighfy.pk%2fcdn%2fshop%2ffiles%2fMulti-Vitamin-70ml1.jpg%3fv%3d1691491074&ehk=C1dp7OyViGZyg7KCD9qsWJ9E%2ftneqtLHMzNIB8MYFI8%3d&risl=&pid=ImgRaw&r=0" alt="Moisturizer">
-                </div>
-                <h3>HydraGlow Cream</h3>
-                <p class="description">Pelembap 24 jam dengan tekstur water-based.</p>
-                <p class="price">Rp 145.000</p>
-                <button class="add-cart">Add to Cart</button>
-            </div>
-            <div class="product-card">
-                <div class="img-container">
-                    <img src="https://images.unsplash.com/photo-1612817288484-6f916006741a?q=80&w=500&auto=format&fit=crop" alt="Sunscreen">
-                </div>
-                <h3>UV Shield SPF 50</h3>
-                <p class="description">Sunscreen transparan, no whitecast, no oily.</p>
-                <p class="price">Rp 129.000</p>
-                <button class="add-cart">Add to Cart</button>
-            </div>
-            <div class="product-card">
-                <div class="img-container">
-                    <img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?q=80&w=500&auto=format&fit=crop" alt="Toner">
-                </div>
-                <h3>Rose Petal Toner</h3>
-                <p class="description">Menyeimbangkan pH kulit setelah mencuci muka.</p>
-                <p class="price">Rp 115.000</p>
-                <button class="add-cart">Add to Cart</button>
-            </div>
-        </div>
-    </section>
-
-    <section id="review" class="review-section">
+    <section id="home" class="hero-section d-flex align-items-center">
         <div class="container">
-            <h2 class="section-title">Glow <span>Stories</span></h2>
-            <div class="review-layout">
-                <form id="beautyForm" class="beauty-form">
-                    <h3>Bagikan Pengalamanmu</h3>
-                    <div class="input-group">
-                        <label>Nama Lengkap</label>
-                        <input type="text" id="userName" placeholder="Contoh: Shima Maharani" required>
+            <div class="row align-items-center">
+                <div class="col-lg-6 hero-text-content">
+                    <span class="badge bg-soft-purple text-accent px-3 py-2 rounded-pill mb-3 fw-bold">✨ New Collection</span>
+                    <h1 class="display-3 fw-bold header-title mb-3">Discover Your <span class="text-accent">Natural</span> Glow</h1>
+                    <p class="lead text-muted mb-5">Formula premium berbahan organik untuk kulit sehat, cerah, dan terlindungi setiap hari. Cantikmu, caramu.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#products" class="btn btn-accent btn-lg rounded-pill px-5 py-3 shadow-sm">Explore</a>
+                        <a href="#review" class="btn btn-outline-accent btn-lg rounded-pill px-5 py-3">See Reviews</a>
                     </div>
-                    <div class="input-group">
-                        <label>Email</label>
-                        <input type="email" id="userEmail" placeholder="email@kamu.com" required>
-                    </div>
-                    <div class="input-group">
-                        <label>Review Anda</label>
-                        <textarea id="userMessage" rows="4" placeholder="Produk mana yang jadi favoritmu?" required></textarea>
-                    </div>
-                    <button type="submit" class="btn-submit">Kirim Testimoni</button>
-                </form>
+                </div>
+                <div class="col-lg-6 mt-5 mt-lg-0">
+                    <img src="https://png.pngtree.com/png-vector/20240913/ourmid/pngtree-skin-care-package-png-image_13542902.png" class="img-fluid hero-img" alt="Shanara Hero">
+                </div>
+            </div>
+        </div>
+    </section>
 
-                <div class="review-display">
-                    <h3>Review Terbaru</h3>
-                    <div id="reviewContainer" class="review-container">
-                        <div class="review-card">
-                            <h4>Amanda Putri</h4>
-                            <p class="review-email">amanda@email.com</p>
-                            <p>"Awalnya ragu, tapi pas coba Radiance Serum-nya beneran nagih! Wajah jadi auto kenyal."</p>
-                            <div class="stars">⭐⭐⭐⭐⭐</div>
+    <section id="features" class="py-5 bg-white">
+        <div class="container py-5">
+            <div class="text-center mb-5 max-w-700 mx-auto">
+                <h2 class="display-5 fw-bold section-title">Why Choose <span class="text-accent">Shanara</span>?</h2>
+            </div>
+            <div class="row g-4 text-center">
+                <div class="col-md-4">
+                    <div class="feature-card p-5 rounded-4 h-100">
+                        <i class="bi bi-flower1 display-4 text-accent mb-4"></i>
+                        <h4 class="fw-bold">100% Organic</h4>
+                        <p class="text-muted mb-0">Hanya bahan alami terbaik untuk kulit sensitifmu.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card p-5 rounded-4 h-100 active">
+                        <i class="bi bi-shield-check display-4 text-accent mb-4"></i>
+                        <h4 class="fw-bold">Dermatologist Tested</h4>
+                        <p class="text-muted mb-0">Teruji secara klinis, aman, dan tanpa efek samping.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card p-5 rounded-4 h-100">
+                        <i class="bi bi-award display-4 text-accent mb-4"></i>
+                        <h4 class="fw-bold">Premium Quality</h4>
+                        <p class="text-muted mb-0">Tekstur ringan, cepat meresap, hasil maksimal.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="py-5 bg-soft">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold section-title">Popular <span class="text-accent">Picks</span></h2>
+                <p class="text-muted">Best seller yang paling dicintai komunitas Shanara Beauty.</p>
+            </div>
+            
+            <div class="row g-4 row-cols-1 row-cols-md-2 row-cols-lg-4">
+                <div class="col">
+                    <div class="product-card card border-0 h-100 shadow-sm overflow-hidden rounded-4">
+                        <div class="position-relative">
+                             <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=500" class="card-img-top" alt="Serum">
                         </div>
-                        <div class="review-card">
-                            <h4>Rania Azzahra</h4>
-                            <p class="review-email">rania.z@email.com</p>
-                            <p>"Sunscreen-nya ringan banget kayak nggak pakai apa-apa. Cocok buat daily."</p>
-                            <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <div class="card-body text-center p-4">
+                            <h6 class="fw-bold text-dark-50 mb-1">Radiance Serum</h6>
+                            <p class="text-muted small mb-2">Serum pencerah ampuh</p>
+                            <p class="text-accent fw-bold h5 mb-3">Rp 189.000</p>
+                            <button class="btn btn-add-cart w-100 rounded-pill py-2">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="product-card card border-0 h-100 shadow-sm overflow-hidden rounded-4">
+                        <img src="https://hips.hearstapps.com/hmg-prod/images/ghi-facemoisturizer-1669653153.png" class="card-img-top" alt="Cream">
+                        <div class="card-body text-center p-4">
+                            <h6 class="fw-bold text-dark-50 mb-1">Moisturizer Gel</h6>
+                            <p class="text-muted small mb-2">Hidrasi 24 jam penuh</p>
+                            <p class="text-accent fw-bold h5 mb-3">Rp 165.000</p>
+                            <button class="btn btn-add-cart w-100 rounded-pill py-2">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col">
+                    <div class="product-card card border-0 h-100 shadow-sm overflow-hidden rounded-4">
+                        <img src="https://cdn.sanity.io/images/hpbe91av/production/903dfa4a4dfdc1fa3261b8ac43d6fa17697fdb56-2016x1512.jpg?w=1536&q=100&auto=format" class="card-img-top" alt="Toner">
+                        <div class="card-body text-center p-4">
+                            <h6 class="fw-bold text-dark-50 mb-1">Balance Toner</h6>
+                            <p class="text-muted small mb-2">Segar & seimbangkan pH</p>
+                            <p class="text-accent fw-bold h5 mb-3">Rp 145.000</p>
+                            <button class="btn btn-add-cart w-100 rounded-pill py-2">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col">
+                    <div class="product-card card border-0 h-100 shadow-sm overflow-hidden rounded-4">
+                        <img src="https://m.media-amazon.com/images/I/61E45LOdhWL._SL1500_.jpg" class="card-img-top" alt="Cleanser">
+                        <div class="card-body text-center p-4">
+                            <h6 class="fw-bold text-dark-50 mb-1">Gentle Cleanser</h6>
+                            <p class="text-muted small mb-2">Bersih tanpa kaku</p>
+                            <p class="text-accent fw-bold h5 mb-3">Rp 129.000</p>
+                            <button class="btn btn-add-cart w-100 rounded-pill py-2">Add to Cart</button>
                         </div>
                     </div>
                 </div>
@@ -152,16 +139,73 @@
         </div>
     </section>
 
-    <footer>
-        <div class="footer-content">
-            <div class="footer-logo">SHANARA <span>Beauty</span></div>
-            <p>Jalan Glow Up No. 10, Jakarta Selatan.</p>
-            <div class="socials">Instagram | TikTok | Shopee</div>
+    <section id="review" class="py-5 bg-white">
+        <div class="container py-5">
+            <div class="text-center mb-5 max-w-700 mx-auto">
+                <h2 class="display-5 fw-bold section-title">Glow <span class="text-accent">Stories</span></h2>
+                <p class="text-muted">Apa kata mereka yang sudah mencoba Shanara? Bagikan pengalamanmu juga!</p>
+            </div>
+            
+            <div id="review-container" class="row g-4 mb-5">
+                </div>
+
+            <div class="review-form-wrapper p-5 rounded-5 bg-soft shadow-sm max-w-700 mx-auto">
+                <h4 class="fw-bold text-center mb-4">Add Your Review</h4>
+                <form id="review-form">
+                    <div class="mb-3">
+                        <input type="text" id="review-name" class="form-control rounded-pill px-4" placeholder="Your Name" required>
+                    </div>
+                    <div class="mb-3">
+                        <textarea id="review-text" class="form-control rounded-4 p-4" rows="3" placeholder="Share your experience..." required></textarea>
+                    </div>
+                    <div class="text-center">
+                        <button type="submit" class="btn btn-accent btn-lg rounded-pill px-5">Submit Review</button>
+                    </div>
+                </form>
+            </div>
         </div>
-        <hr>
-        <p class="copy">&copy; 2026 Shanara Beauty. All Rights Reserved.</p>
+    </section>
+
+    <footer class="py-5 bg-dark text-white-50">
+        <div class="container py-4">
+            <div class="row g-5">
+                <div class="col-lg-5">
+                    <a class="navbar-brand logo text-white mb-3 d-block fs-2" href="#">SHANARA <span>Beauty</span></a>
+                    <p class="small pe-lg-5">Misi kami adalah menghadirkan kecantikan alami yang sehat melalui produk organik berkualitas premium. Join the glow community.</p>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h6 class="fw-bold text-white mb-3">Links</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="#home" class="text-white-50 text-decoration-none">Home</a></li>
+                        <li><a href="#products" class="text-white-50 text-decoration-none">Products</a></li>
+                        <li><a href="#review" class="text-white-50 text-decoration-none">Reviews</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h6 class="fw-bold text-white mb-3">Shop</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="#" class="text-white-50 text-decoration-none">Serum</a></li>
+                        <li><a href="#" class="text-white-50 text-decoration-none">Creams</a></li>
+                        <li><a href="#" class="text-white-50 text-decoration-none">Sets</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-4">
+                    <h6 class="fw-bold text-white mb-3">Follow Us</h6>
+                    <div class="d-flex gap-3 social-links">
+                        <a href="#" class="text-white fs-4"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="bi bi-tiktok"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="bi bi-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-5 border-white-10">
+            <div class="text-center small">
+                <p class="mb-0">&copy; 2024 Shanara Beauty. All Rights Reserved. Crafted with <i class="bi bi-heart-fill text-danger"></i> by Shima Maharani.</p>
+            </div>
+        </div>
     </footer>
 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
